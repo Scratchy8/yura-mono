@@ -32,14 +32,15 @@ Thin, Extralight, Light, Regular, Medium, Semibold, Bold, Extrabold, Black (with
 ## Linux
 
 1. Download and extract the font files.
-2. Copy them to your local fonts directory:bash
+2. Copy them to your local fonts directory:
+```
 mkdir -p ~/.local/share/fonts/YuraMono
 cp *.ttf ~/.local/share/fonts/YuraMono/
-Use code with caution.
-3. Refresh your font cache:bash
+```
+3. Refresh your font cache:
+```
 fc-cache -fv
-Use code with caution.
-
+```
 # Editor Configuration
 
 
