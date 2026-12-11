@@ -79,4 +79,4 @@ Add the following to your settings.json file:
 
 ___
 
-*Yura Mono is a derivative build of Iosevka and is licensed under the SIL Open Font License 1.1. See the LICENSE file for details.*
+*Yura Mono is a derivative build of Iosevka and is licensed under the SIL Open Font License 1.1. See the LICENSE file for details. Coming soon: Yura Sans.*
